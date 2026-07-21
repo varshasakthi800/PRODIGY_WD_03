@@ -1,0 +1,131 @@
+*{
+    margin:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    user-select:none;
+    color:white;
+}
+main{
+    background:#0A0519;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+#header{
+    display:flex;
+    width:90vw;
+    max-width:300px;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+#header .player{
+    background:#17122A;
+    width:18vw;
+    height:18vw;
+    max-width:60px;
+    max-height:60px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:clamp(20px, 5vw, 30px);
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:12px;
+    border:solid 4px #17122A;
+    opacity:0.5;
+    transition:0.3s;
+}
+#header .player:hover{
+    border:solid 4px #2A2343;
+}
+#header .player-active{
+    opacity:1;
+    border:solid 4px #2A2343;
+}
+#header #xPlayerDisplay{
+    color:#1892EA;
+}
+#header #oPlayerDisplay{
+    color:#A737FF;
+}
+#board{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    width:90vw;
+    max-width:300px;
+    aspect-ratio:1/1;
+    grid-template-rows:repeat(3, 70px);
+    gap:3vw;
+}
+#board .cell{
+    background:#17122A;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:clamp(24px, 6vw, 36px);
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s background;
+}
+#board .cell:hover{
+    background:#2A2343;
+}
+#restartBtn{
+    margin-top:30px;
+    width:90vw;
+    max-width:300px;
+    background:#17122A;
+    padding-top:8px;
+    padding-bottom:8px;
+    border:none;
+    border-radius:12px;
+    font-weight:600;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s background;
+    visibility:hidden;
+}
+#restartBtn:hover{
+    background:#2A2343;
+}
+@media(max-width:480px){
+    #board{
+        gap:4vw;
+    }
+    #header{
+        margin-bottom:20px;
+    }
+    #restartBtn{
+        font-size:14px;
+        padding:10px;
+    }
+}
+#modeSelection{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.modeBtn{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#17122A;
+    color:white;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.modeBtn:hover{
+    background:#2A2343;
+}
+
+.modeBtn.active{
+    background:#1892EA;
+}

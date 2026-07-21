@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width">
+        <title>TicTacToe Game</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main>
+            <div id="modeSelection">
+                <button class="modeBtn active" onclick="setMode('pvp')">Play with Friend</button>
+                <button class="modeBtn" onclick="setMode('ai')">Play with Computer</button>
+            </div>
+            <header id="header">
+                <div class="player player-active" id="xPlayerDisplay" onclick="choosePlayer('X')">
+                    X
+                </div>
+                <h3 id="titleHeader">Choose</h3>
+                <div class="player" id="oPlayerDisplay" onclick="choosePlayer('O')">
+                    O
+                </div>
+            </header>
+            <div id="board">
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+                <div class="cell"></div>
+            </div>
+            <button id="restartBtn">Restart</button>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
